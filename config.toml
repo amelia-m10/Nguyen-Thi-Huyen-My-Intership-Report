@@ -1,4 +1,4 @@
-baseURL = "https://Amelia-m10.github.io/aws-workshop/"
+baseURL = "https://amelia-m10.github.io/aws-workshop/"
 relativeURLs = false
 canonifyURLs = false
 defaultContentLanguage = "en"
